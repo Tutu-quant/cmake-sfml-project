@@ -21,6 +21,10 @@ set(SFML_BUILD_TESTS_SUITE OFF CACHE BOOL "" FORCE)
 
 FetchContent_MakeAvailable(SFML)
 
-add_executable(MiniCAD src/main.cpp)
+add_executable(MiniCAD
+    src/main.cpp
+    src/Algorithms.cpp
+    src/rendering/Grid.cpp
+)
 
 target_link_libraries(MiniCAD PRIVATE SFML::Graphics)
