@@ -24,5 +24,7 @@ FetchContent_MakeAvailable(SFML)
 add_executable(MiniCAD
     src/main.cpp
     src/Algorithms.cpp
+    src/rendering/Grid.cpp
 )
+
 target_link_libraries(MiniCAD PRIVATE SFML::Graphics)
