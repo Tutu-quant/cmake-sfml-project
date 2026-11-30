@@ -24,5 +24,12 @@ FetchContent_MakeAvailable(SFML)
 add_executable(MiniCAD
     src/main.cpp
     src/Algorithms.cpp
+    src/Transform2D.cpp
+    src/Clipping.cpp
+    src/Shape.cpp
+    src/Scene.cpp
+    src/History.cpp
+    src/Storage.cpp
+    src/UI.cpp
 )
 target_link_libraries(MiniCAD PRIVATE SFML::Graphics)
