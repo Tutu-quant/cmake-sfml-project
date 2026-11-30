@@ -34,4 +34,5 @@ add_executable(MiniCAD
     src/UI.cpp
 )
 
+target_include_directories(MiniCAD PRIVATE include)
 target_link_libraries(MiniCAD PRIVATE SFML::Graphics)
