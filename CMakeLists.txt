@@ -10,8 +10,8 @@ include(FetchContent)
 FetchContent_Declare(
     SFML
     GIT_REPOSITORY https://github.com/SFML/SFML.git
-    GIT_TAG  3.0.2
-    GIT_SHALLOW  TRUE
+    GIT_TAG 3.0.2
+    GIT_SHALLOW TRUE
 )
 
 set(SFML_BUILD_AUDIO OFF CACHE BOOL "" FORCE)
@@ -25,6 +25,13 @@ add_executable(MiniCAD
     src/main.cpp
     src/Algorithms.cpp
     src/rendering/Grid.cpp
+    src/Transform2D.cpp
+    src/Clipping.cpp
+    src/Shape.cpp
+    src/Scene.cpp
+    src/History.cpp
+    src/Storage.cpp
+    src/UI.cpp
 )
 
 target_link_libraries(MiniCAD PRIVATE SFML::Graphics)
